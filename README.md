@@ -24,6 +24,7 @@
 - Link to live GitHub Pages site (if applicable)
 - How to run a Python script
 - How to open the map]
+- shapefiles have not been uploaded to repo in \data because of size limitations. Follow instructions in Jupyter Notebooks to download shapefiles from geofabrik.
 
 ## Repository Structure
 [Brief description of folders and key files]
